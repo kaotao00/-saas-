@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NimbusOS Dashboard - 产品原型控制台</title>
+  <meta name="description" content="NimbusOS 产品原型控制台，演示经营驾驶舱、客户健康、任务编排与增长洞察。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"></span>
+        <span class="brand-text">NimbusOS</span>
+      </a>
+      <div class="sidebar-block">
+        <span class="section-kicker">Workspace</span>
+        <h3>Blueport Growth Ops</h3>
+        <p>产品原型环境</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#overview">经营概览</a>
+        <a href="#accounts">客户健康</a>
+        <a href="#playbooks">Playbook</a>
+        <a href="#feed">动态</a>
+      </nav>
+      <div class="sidebar-block sidebar-actions">
+        <a class="button button-primary" href="contact.html">申请正式版</a>
+        <a class="button button-secondary" href="index.html">返回官网</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div>
+          <span class="section-kicker">Revenue OS Prototype</span>
+          <h1>欢迎回来，Lin。</h1>
+          <p>这里是 NimbusOS 的交互式产品原型，你可以切换客户分层、查看任务队列和模拟经营动作。</p>
+        </div>
+        <div class="dashboard-user">
+          <span class="tiny-pill" id="prototype-status">Mock Session</span>
+          <a class="button button-secondary" href="login.html">退出</a>
+        </div>
+      </header>
+
+      <section class="dashboard-stats" id="overview">
+        <article class="metric-card">
+          <span>Pipeline Coverage</span>
+          <strong id="metric-pipeline">3.6x</strong>
+          <small>较上周 +0.4x</small>
+        </article>
+        <article class="metric-card">
+          <span>Renewal Risk</span>
+          <strong id="metric-risk">12</strong>
+          <small>高风险账户数</small>
+        </article>
+        <article class="metric-card">
+          <span>Playbooks Fired</span>
+          <strong id="metric-playbook">146</strong>
+          <small>本周自动执行</small>
+        </article>
+        <article class="metric-card">
+          <span>Expansion Forecast</span>
+          <strong id="metric-expansion">¥2.1M</strong>
+          <small>未来 60 天预测</small>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="dashboard-panel" id="accounts">
+          <div class="panel-heading">
+            <span>客户健康视图</span>
+            <div class="pill-row" id="health-filters"></div>
+          </div>
+          <div class="table-like" id="account-list"></div>
+        </article>
+
+        <article class="dashboard-panel" id="playbooks">
+          <div class="panel-heading">
+            <span>待执行 Playbook</span>
+            <span class="tiny-pill">可切换状态</span>
+          </div>
+          <div class="task-list" id="task-list"></div>
+        </article>
+      </section>
+
+      <section class="dashboard-grid dashboard-grid-bottom">
+        <article class="dashboard-panel focus-panel">
+          <div class="panel-heading">
+            <span>本周经营重点</span>
+            <span class="tiny-pill">AI Suggested</span>
+          </div>
+          <div class="focus-card" id="focus-card"></div>
+        </article>
+
+        <article class="dashboard-panel" id="feed">
+          <div class="panel-heading">
+            <span>实时动态</span>
+            <button class="button button-secondary button-compact" id="simulate-feed" type="button">模拟新增事件</button>
+          </div>
+          <div class="feed-stream" id="feed-stream"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
