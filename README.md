@@ -177,3 +177,17 @@ Open: `http://127.0.0.1:8000`
 - The SQLite database is initialized automatically on first run
 - Demo content and a default account are included
 - `.gitignore` excludes `nimbus.db`, `.venv`, and cache files
+<img width="1893" height="899" alt="微信图片_20260402000905_799_12" src="https://github.com/user-attachments/assets/3b4e79ca-2b9f-4a66-b780-af1eb0cb6630" />
+<img width="1819" height="903" alt="微信图片_20260402000905_800_12" src="https://github.com/user-attachments/assets/db63cb41-de20-425e-aa79-e72b72b10951" />
+<img width="1835" height="858" alt="微信图片_20260402000905_801_12" src="https://github.com/user-attachments/assets/bb212d96-807c-4036-b873-3e7690980f72" />
+<img width="1824" height="615" alt="微信图片_20260402000905_802_12" src="https://github.com/user-attachments/assets/9032ce91-6a04-47ca-81fb-66ca703cb911" />
+<img width="1805" height="806" alt="微信图片_20260402000905_803_12" src="https://github.com/user-attachments/assets/7933d981-2968-47c6-b3e4-3181a5c1acec" />
+<img width="1499" height="206" alt="微信图片_20260402000905_804_12" src="https://github.com/user-attachments/assets/b940bb7f-3176-4b79-b1d5-6a30169d503c" />
+<img width="1892" height="968" alt="微信图片_20260402000905_805_12" src="https://github.com/user-attachments/assets/feaad82f-2903-4507-9585-4f740ffcac0b" />
+<img width="1920" height="608" alt="微信图片_20260402000905_806_12" src="https://github.com/user-attachments/assets/fd527b03-2655-4728-8efa-77f94dcfd1a8" />
+<img width="1821" height="896" alt="微信图片_20260402000909_808_12" src="https://github.com/user-attachments/assets/270ac979-4620-4514-921d-cc989c19e294" />
+<img width="1786" height="805" alt="微信图片_20260402000909_809_12" src="https://github.com/user-attachments/assets/2a60f7f8-5aca-402a-9633-c01c1cbb10bc" />
+<img width="1788" height="792" alt="微信图片_20260402000909_810_12" src="https://github.com/user-attachments/assets/934d965c-8a92-421f-bb7d-9428623f1d66" />
+<img width="1550" height="475" alt="微信图片_20260402000905_807_12" src="https://github.com/user-attachments/assets/332f9f36-198b-4c1a-9751-c8ffa58c450d" />
+
+
